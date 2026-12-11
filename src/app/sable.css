@@ -1,0 +1,210 @@
+/*
+ * Sable 外观层：只覆盖 DeepSeek chat-demo 的颜色与字体令牌，不改组件结构。
+ * 配色、字体与落地页（src/landing/index.html）保持一致。
+ * 必须在 theme.css 之后加载。
+ */
+
+:root {
+  --dsw-font-family:
+    'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', system-ui, sans-serif;
+  --sable-display:
+    'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei UI',
+    system-ui, sans-serif;
+  --sable-serif:
+    'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+}
+
+body {
+  --ds-font-family-code:
+    'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'PingFang SC',
+    'Microsoft YaHei UI', monospace;
+}
+
+/* ── 浅色 ───────────────────────────────────────── */
+body {
+  --dsw-alias-bg-base: #f7f7f8;
+  --dsw-alias-bg-layer-2: #ffffff;
+  --dsw-alias-bg-layer-3: #ffffff;
+  --dsw-alias-bg-skeleton: rgba(27, 27, 31, 0.05);
+  --dsw-alias-border-l1: #e8e8ea;
+  --dsw-alias-border-l2-darkmode-thin: #dedee1;
+  --dsw-alias-border-l2: #dedee1;
+  --dsw-alias-border-l3: #c9c9ce;
+  --dsw-alias-brand-primary-invert: #26428b;
+  --dsw-alias-brand-primary: #26428b;
+  --dsw-alias-brand-text: #4d6bfe;
+  --dsw-alias-button-contrast-fill: #5b5b61;
+  --dsw-alias-button-elevated-fill: #ffffff;
+  --dsw-alias-button-ghost-active-border: rgba(38, 66, 139, 0.35);
+  --dsw-alias-button-ghost-active-fill: rgba(38, 66, 139, 0.09);
+  --dsw-alias-button-ghost-active-hover: rgba(38, 66, 139, 0.15);
+  --dsw-alias-button-primary-fill: #26428b;
+  --dsw-alias-button-primary-hover: #1e3675;
+  --dsw-alias-interactive-bg-active: rgba(27, 27, 31, 0.09);
+  --dsw-alias-interactive-bg-hover: rgba(27, 27, 31, 0.05);
+  --dsw-alias-interactive-bg-hover-accent: rgba(27, 27, 31, 0.12);
+  --dsw-alias-label-caption: #a0a0a6;
+  --dsw-alias-label-dimmed: #dedee1;
+  --dsw-alias-label-primary-foreground: #ffffff;
+  --dsw-alias-label-primary-inverted: #ffffff;
+  --dsw-alias-label-primary: #252529;
+  --dsw-alias-label-secondary: #5c5c63;
+  --dsw-alias-label-tertiary: #88888f;
+  --dsw-alias-markdown-citation: #eeeeef;
+  --dsw-alias-markdown-code-block-banner: #eeeeef;
+  --dsw-alias-markdown-code-block: #f3f3f4;
+  --dsw-alias-markdown-inline-code: #eeeeef;
+  --dsw-alias-markdown-placeholder: #f1f1f2;
+  --dsw-alias-markdown-tag: #f1f1f2;
+  --dsw-alias-toast-bg: #29292e;
+  --dsw-specific-bubble: #f1f1f2;
+  --dsw-specific-input-major: #ffffff;
+  --dsw-specific-login-input: #f1f1f2;
+  --dsw-alias-tooltip-bg: #29292e;
+  --dsw-specific-selector: #f1f1f2;
+  --dsw-specific-sidebar-fill: #f1f1f2;
+  --dsw-specific-sidebar-nav-item-active-accent: #e8e8ea;
+  --dsw-specific-sidebar-nav-item-hover: #eeeeef;
+  --dsw-shadow-lv3:
+    0 0 1px 0 rgba(30, 30, 35, 0.2), 0 0 4px 0 rgba(30, 30, 35, 0.03),
+    0 12px 32px 0 rgba(30, 30, 35, 0.1);
+}
+
+/* ── 深色 ───────────────────────────────────────── */
+body[data-ds-dark-theme] {
+  --dsw-alias-bg-base: #1b1b1f;
+  --dsw-alias-bg-layer-2: #202126;
+  --dsw-alias-bg-layer-3: #27282e;
+  --dsw-alias-bg-skeleton: rgba(236, 237, 239, 0.07);
+  --dsw-alias-border-l1: #303138;
+  --dsw-alias-border-l2-darkmode-thin: #383940;
+  --dsw-alias-border-l2: #383940;
+  --dsw-alias-border-l3: #4a4b53;
+  --dsw-alias-brand-primary-invert: #7c93e8;
+  --dsw-alias-brand-primary: #7c93e8;
+  --dsw-alias-brand-text: #7c93e8;
+  --dsw-alias-button-contrast-fill: #b7bac2;
+  --dsw-alias-button-elevated-fill: #292a30;
+  --dsw-alias-button-ghost-active-border: rgba(124, 147, 232, 0.4);
+  --dsw-alias-button-ghost-active-fill: rgba(124, 147, 232, 0.13);
+  --dsw-alias-button-ghost-active-hover: rgba(124, 147, 232, 0.2);
+  --dsw-alias-button-primary-fill: #7c93e8;
+  --dsw-alias-button-primary-hover: #91a5ef;
+  --dsw-alias-interactive-bg-active: rgba(236, 237, 239, 0.12);
+  --dsw-alias-interactive-bg-hover: rgba(236, 237, 239, 0.06);
+  --dsw-alias-interactive-bg-hover-accent: rgba(236, 237, 239, 0.2);
+  --dsw-alias-label-caption: #858994;
+  --dsw-alias-label-dimmed: #383940;
+  --dsw-alias-label-primary-foreground: #ffffff;
+  --dsw-alias-label-primary-inverted: #202126;
+  --dsw-alias-label-primary: #eceDEF;
+  --dsw-alias-label-secondary: #b7bac2;
+  --dsw-alias-label-tertiary: #858994;
+  --dsw-alias-markdown-citation: #292a30;
+  --dsw-alias-markdown-code-block-banner: #202126;
+  --dsw-alias-markdown-code-block: #18191d;
+  --dsw-alias-markdown-inline-code: #292a30;
+  --dsw-alias-markdown-placeholder: #292a30;
+  --dsw-alias-markdown-tag: #292a30;
+  --dsw-alias-toast-bg: #292a30;
+  --dsw-specific-bubble: #292a30;
+  --dsw-specific-input-major: #202126;
+  --dsw-specific-login-input: #18191d;
+  --dsw-alias-tooltip-bg: #292a30;
+  --dsw-specific-selector: #292a30;
+  --dsw-specific-sidebar-fill: #202126;
+  --dsw-specific-sidebar-nav-item-active-accent: #303138;
+  --dsw-specific-sidebar-nav-item-hover: #292a30;
+  --dsw-shadow-lv3: 0 0 1px 0 rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+body {
+  --dsw-static-blue-300: rgba(38, 66, 139, 0.35);
+  --dsw-static-blue-50: rgba(38, 66, 139, 0.09);
+  --dsw-static-blue-100: rgba(38, 66, 139, 0.15);
+  --dsw-static-blue-450: #1e3675;
+  --dsw-static-blue-500: #26428b;
+  --dsw-alias-brand-interactive: #4d6bfe;
+  --dsw-alias-focus-ring: #4d6bfe;
+  --dsw-alias-brand-text: #4d6bfe;
+  --dsw-alias-brand-link: #4d6bfe;
+}
+body[data-ds-dark-theme] {
+  --dsw-static-blue-300: rgba(124, 147, 232, 0.4);
+  --dsw-static-blue-50: rgba(124, 147, 232, 0.13);
+  --dsw-static-blue-100: rgba(124, 147, 232, 0.2);
+  --dsw-static-blue-450: #91a5ef;
+  --dsw-static-blue-500: #7c93e8;
+  --dsw-alias-brand-text: #4d6bfe;
+  --dsw-alias-brand-link: #4d6bfe;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--dsw-alias-brand-primary) 32%, transparent);
+}
+
+/* ── 品牌与欢迎页 ───────────────────────────────── */
+.sable-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--dsw-alias-brand-primary);
+}
+
+.sable-brand svg,
+.sable-brand img {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.sable-brand img {
+  border-radius: 6px;
+  display: block;
+}
+
+.sable-brand span {
+  font-family: var(--sable-serif);
+  font-size: 21px;
+  line-height: 1;
+  font-weight: 400;
+  padding-bottom: 2px;
+  color: var(--dsw-alias-label-primary);
+}
+
+/* ── Liquid Glass 材质层（hyalite 真折射，二改） ─────────────
+ * 环境光晕给玻璃提供可弯折的背景；表面半透明 + 透镜位移。
+ * 不支持 SVG backdrop-filter 时回退毛玻璃。 */
+#root > div {
+  background-image:
+    radial-gradient(58vw 44vw at 88% -8%, rgba(124, 147, 232, 0.42), transparent 62%),
+    radial-gradient(46vw 38vw at -10% 96%, rgba(77, 107, 254, 0.34), transparent 60%),
+    radial-gradient(34vw 28vw at 42% 112%, rgba(232, 121, 249, 0.2), transparent 62%);
+}
+body {
+  --dsw-specific-sidebar-fill: rgba(241, 241, 242, 0.62);
+  --dsw-specific-input-major: rgba(255, 255, 255, 0.58);
+  --dsw-alias-bg-layer-2: rgba(255, 255, 255, 0.7);
+  --dsw-alias-toast-bg: rgba(41, 41, 46, 0.72);
+}
+body[data-ds-dark-theme] #root > div {
+  background-image:
+    radial-gradient(58vw 44vw at 88% -8%, rgba(124, 147, 232, 0.34), transparent 62%),
+    radial-gradient(46vw 38vw at -10% 96%, rgba(38, 66, 139, 0.5), transparent 60%),
+    radial-gradient(34vw 28vw at 42% 112%, rgba(124, 58, 237, 0.26), transparent 62%);
+}
+body[data-ds-dark-theme] {
+  --dsw-specific-sidebar-fill: rgba(32, 33, 38, 0.58);
+  --dsw-specific-input-major: rgba(32, 33, 38, 0.56);
+  --dsw-alias-bg-layer-2: rgba(32, 33, 38, 0.68);
+  --dsw-alias-toast-bg: rgba(41, 42, 48, 0.72);
+}
+[data-glass] {
+  backdrop-filter: var(--hyalite, blur(16px) saturate(1.55));
+  -webkit-backdrop-filter: var(--hyalite, blur(16px) saturate(1.55));
+  box-shadow: var(--hyalite-edge, none), 0 18px 44px rgba(30, 45, 90, 0.14);
+}
+body[data-ds-dark-theme] [data-glass] {
+  box-shadow: var(--hyalite-edge, none), 0 18px 44px rgba(0, 0, 0, 0.38);
+}

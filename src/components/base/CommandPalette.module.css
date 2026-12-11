@@ -1,0 +1,8 @@
+.modal { width: 560px; padding-bottom: 12px; }
+.main { display: flex; flex-direction: column; gap: 8px; }
+.input { box-sizing: border-box; width: 100%; padding: 12px 14px; border: 1px solid var(--dsw-alias-border-inverted); border-radius: 12px; color: var(--dsw-alias-label-primary); background: var(--dsw-specific-input-major); font: inherit; outline-color: var(--dsw-alias-brand-primary); }
+.results { max-height: min(55vh, 420px); overflow: auto; }
+.option { display: flex; width: 100%; justify-content: space-between; gap: 16px; padding: 10px 12px; border: 0; border-radius: 10px; color: var(--dsw-alias-label-primary); background: transparent; text-align: left; font: inherit; cursor: pointer; }
+.option small { color: var(--dsw-alias-label-secondary); }
+.selected, .option:hover { background: var(--dsw-alias-interactive-bg-hover); }
+.empty { padding: 14px 12px; color: var(--dsw-alias-label-secondary); }

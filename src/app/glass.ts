@@ -13,7 +13,9 @@ declare global {
 
 export function initGlass() {
   const H = window.Hyalite
-  if (!H || !H.supported()) return
+  if (!H || !H.supported()) {
+    return
+  }
   H.watch(document.body, '[data-glass="lg"]', {
     bevel: 30, thickness: 52, blur: 2.5, dispersion: 1.4, rim: 1.35, shade: 0.34, materialize: 700,
   })
